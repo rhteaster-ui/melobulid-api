@@ -1,13 +1,16 @@
-MoleBuild
+# MoleBuild
 
-Wrapper sederhana untuk mendapatkan data counter hero Mobile Legends dari MoleBuild.
+Simple Node.js wrapper for MoleBuild Mobile Legends counter data.
 
-Install
+## Installation
 
+```bash
 npm install molebuild
+```
 
-Contoh Penggunaan
+## Usage
 
+```js
 import MoleBuild from "molebuild";
 
 const ml = new MoleBuild();
@@ -15,29 +18,35 @@ const ml = new MoleBuild();
 const result = await ml.counter("Zetian");
 
 console.log(result);
+```
 
-Fitur
+## Search Hero
 
-Cari Hero
-
+```js
 const heroes = await ml.searchHero("zet");
 
 console.log(heroes);
+```
 
-Lihat Counter Hero
+## Get Hero Counters
 
+```js
 const data = await ml.counter("Fanny");
 
 console.log(data);
+```
 
-Lihat Hero yang Dicounter
+## Get Countered Heroes
 
+```js
 const data = await ml.counteredBy("Fanny");
 
 console.log(data);
+```
 
-Contoh Output
+## Example Output
 
+```json
 {
   "status": true,
   "hero": "Zetian",
@@ -49,46 +58,37 @@ Contoh Output
     }
   ]
 }
+```
 
-Data yang Tersedia
+## Available Data
 
 - Hero Name
-- Hero Counter
-- Total Votes
-- Votes Per Hero
 - Hero Roles
 - Hero Image
+- Counter Heroes
+- Total Votes
+- Vote Count
 - Counter Reasons
 
-Cocok Untuk
+## Suitable For
 
-- WhatsApp Bot
-- Telegram Bot
-- Discord Bot
-- Mobile Legends Website
+- WhatsApp Bots
+- Telegram Bots
+- Discord Bots
+- Mobile Legends Websites
 - CLI Tools
 - Node.js Projects
 
-Community
+## Community
 
-Gabung channel untuk update package, project baru, dan tools lainnya:
-
-👉 Join WhatsApp Channel
+Join WhatsApp Channel:
 
 https://whatsapp.com/channel/0029VbBjyjlJ93wa6hwSWa0p
 
-Community
+## License
 
-Gabung channel untuk update package, project baru, dan tools lainnya:
+MIT
 
-👉 Join WhatsApp Channel
-
-https://whatsapp.com/channel/0029VbBjyjlJ93wa6hwSWa0p
-
-License
-
-MIT License
-
-Author
+## Maintainer
 
 RHMT
