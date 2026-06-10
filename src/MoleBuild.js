@@ -4,7 +4,7 @@ import axios from "axios";
 export default class MoleBuild {
   constructor({apikey} = {}) {
     this.baseURL = "https://bfnagdegsgqrrhlurlpc.supabase.co/rest/v1";
-    this.apikey = apikey || "PASTE_ANON_KEY";
+    this.apikey = apikey || "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJmbmFnZGVnc2dxcnJobHVybHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTM3MTE1NzQsImV4cCI6MjA2OTI4NzU3NH0._RoSCboOxjr3ldxbn_WYPGOCsTADqV6siaS0wVmkBSA";
     this._heroes = null;
   }
 
